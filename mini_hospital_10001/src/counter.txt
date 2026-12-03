@@ -1,0 +1,5 @@
+last_pasien=2
+last_kunjungan=1
+last_antrean_U=2
+last_antrean_G=1
+last_antrean_A=0
